@@ -1,0 +1,20 @@
+{
+  "name": "cidr_trie",
+  "package": "cidr-trie",
+  "version": "1.0.0",
+  "title": "مكتبة cidr_trie — مكتبة cidr_trie للغة APL للغة APL",
+  "description": "مكتبة cidr_trie للغة APL. كلمات عربية للغة APL تلف حزمة cidr_trie.",
+  "entry": "cidr_trie_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cidr-trie"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cidr_trie"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cidr_trie"
+}
